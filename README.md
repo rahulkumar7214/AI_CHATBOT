@@ -1,8 +1,10 @@
-## 🤖 AI Chatbot -Powered by Gemini AI
-```
-An AI-powered chatbot built using React, TailWind, Node.js, Express, MongoDB, and the Gemini API.
-This project allows users to generate AI responses, save chat history, and revisit past conversations.
-```
+## 🤖 AI Chatbot — Powered by Gemini AI
+- ✅ **User Authentication** via **Email OTP Verification**
+- 🧵 **Create & Manage Multiple Chats**
+- 💬 **Real-time AI Conversations**
+- 💾 **Auto-Save Chat History** to MongoDB
+- 🕒 **Revisit Previous Conversations**
+- ⚡ **Clean, Minimal UI** with smooth UX
 
 ## ✨ Features
 ```
