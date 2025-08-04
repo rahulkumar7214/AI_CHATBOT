@@ -1,13 +1,19 @@
-🧠 AI Chatbot
-An AI-powered chatbot built using React, Node.js, Express, MongoDB, and the Gemini API. This project allows users to generate AI responses, save chat history, and revisit past conversations.
+## 🤖 AI Chatbot -Powered by Gemini AI
+```
+An AI-powered chatbot built using React, TailWind, Node.js, Express, MongoDB, and the Gemini API.
+This project allows users to generate AI responses, save chat history, and revisit past conversations.
+```
 
-✨ Features
+## ✨ Features
+```
 -> 🧠 Gemini-powered responses to user prompts
 -> 💬 Chat history saved per user session
 -> 🔐 User authentication and session handling
 -> 📁 View, delete, and create new chat sessions
 -> ⚙️ React frontend with Tailwind CSS styling
 -> 📡 RESTful backend using Express.js and MongoDB
+
+```
 
 ## 🛠️ Tech Stack
 
@@ -21,7 +27,9 @@ An AI-powered chatbot built using React, Node.js, Express, MongoDB, and the Gemi
 | JWT & bcrypt  | Auth handling                  |
 | Gemini API    | AI responses                   |
 
-## 📂 Folder Structure
+
+## 📂 Folder Structure 
+```
 ├── backend/
 │ ├── controllers/
 │ ├── models/
@@ -31,40 +39,50 @@ An AI-powered chatbot built using React, Node.js, Express, MongoDB, and the Gemi
 │ ├── components/
 │ ├── contexts/
 │ ├── pages/
-│ └── App.jsx
+│ └── App.jsx 
 
-🚀 Getting Started
+```
+
+## 🚀 Getting Started
 1. Clone the repo
+```
 git clone https://github.com/yourusername/ai-chatbot.git
 cd ai-chatbot
-
+```
 2. Setup Backend
+```
 cd backend
 npm install
 npm run dev
-
+```
 
 3. Setup Frontend
+```
 cd frontend
 npm install
 npm run dev
+```
 
-🔑 Environment Variables
+4. 🔑 Environment Variables
+```
 PORT=5000
 Db_url=your_mongodb_connection_string
 Password=your_app_password_or_email_password
 Gmail=your_email_address
-
 Activation_sec=your_activation_secret_key
 Jwt_sec=your_jwt_secret_key
-
-🧪 Gemini API Setup
+```
+5. 🧪 Gemini API Setup
+```
 1.Get API key from Google AI Studio
 2.Replace the key in ChatContext.jsx:
-url: "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=YOUR_API_KEY"
+  url: "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=YOUR_API_KEY"
+```
 
-⭐ Acknowledgements
--> Google Gemini API
--> React & Tailwind Docs
--> [MERN Stack Community]
+## ⭐ Acknowledgements
+
+- 🙏 **[Google Gemini API](https://deepmind.google/technologies/gemini/)** – Powering the AI intelligence behind this chatbot.
+- ⚛️ **[React](https://reactjs.org/)** – For building the user interface.
+- 🎨 **[Tailwind CSS](https://tailwindcss.com/)** – For rapid and responsive styling.
+- 🧩 **[MERN Stack Community](https://www.mongodb.com/mern-stack)** – For full-stack development resources and support.
 
